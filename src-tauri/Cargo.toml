@@ -1,0 +1,25 @@
+[package]
+name = "xkcd-reader"
+version = "0.1.0"
+description = "A cozy desktop reader for xkcd comics"
+authors = ["xkcd reader contributors"]
+edition = "2021"
+rust-version = "1.92"
+
+[lib]
+name = "xkcd_reader_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+base64 = "0.22"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

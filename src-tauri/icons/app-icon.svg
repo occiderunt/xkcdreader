@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <clipPath id="tile">
+      <rect x="72" y="72" width="880" height="880" rx="208" />
+    </clipPath>
+  </defs>
+
+  <!-- Rounded sky tile -->
+  <rect x="72" y="72" width="880" height="880" rx="208" fill="#73C5F5" stroke="#17252E" stroke-width="36" />
+
+  <g clip-path="url(#tile)">
+    <!-- Soft paper hill -->
+    <path d="M40 872 C 218 760, 384 850, 548 830 C 704 812, 834 760, 990 804 L 990 1000 L 40 1000 Z" fill="#FFFDF8" opacity="0.6" />
+
+    <!-- Apricot sun -->
+    <circle cx="742" cy="288" r="124" fill="#F5A373" stroke="#17252E" stroke-width="32" />
+
+    <!-- Stick figure -->
+    <g fill="none" stroke="#17252E" stroke-width="38" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="394" cy="392" r="112" fill="#FFFDF8" />
+      <path d="M394 504 L394 680" />
+      <path d="M214 584 L394 548 L580 592" />
+      <path d="M394 680 L298 842" />
+      <path d="M394 680 L502 842" />
+    </g>
+  </g>
+</svg>

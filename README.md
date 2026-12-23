@@ -4,6 +4,8 @@ A warm, distraction-free desktop reader for [xkcd](https://xkcd.com), built with
 
 The interface is built around pastel sky blue `#73C5F5` and apricot `#F5A373`, set against warm paper and dark ink.
 
+THE LOGO IS NOT AI GENERATED, RATHER IT IS SIMPLE VECTOR ART.
+
 ## Features
 
 - **Latest comic** — loads `https://xkcd.com/info.0.json` on launch.

@@ -1,5 +1,11 @@
 # xkcd reader
 
+
+<p align="center">
+  <img src="assets/screenshot.png" alt="Project screenshot" width="500">
+</p>
+
+
 A warm, distraction-free desktop reader for [xkcd](https://xkcd.com), built with **Tauri v2**, **React 19**, and **TypeScript**. It opens on the latest comic, lets you jump to any issue by number, shows the hidden alt text, and keeps a local library of saved comics and reading history.
 
 The interface is built around pastel sky blue `#73C5F5` and apricot `#F5A373`, set against warm paper and dark ink.
